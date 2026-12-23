@@ -1,34 +1,24 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
-
-const jost = Jost({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-jost",
+const montserrat = localFont({
+  src: "./fonts/montserrat.woff2",
+  weight: "100 900",
+  variable: "--font-montserrat",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "DermNexus — Kozmetik Kimyasında Yapay Zeka",
+  title: "DermNexus: cilt bakım ürünlerin birlikte kullanılır mı?",
   description:
-    "Farklı markaların kozmetik ürünleri arasındaki kimyasal çakışmaları ve cilt uyumunu RAG mimarisiyle denetleyen, çift taraflı bir derin teknoloji ekosistemi.",
+    "Farklı markaların cilt bakım ürünlerini içindekiler listesinden karşılaştırır, aynı gece kullanılmaması gerekenleri nedeniyle gösterir.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="tr" className={`${cormorant.variable} ${jost.variable}`}>
-      <body className="antialiased">{children}</body>
+    <html lang="tr" className={montserrat.variable}>
+      <body>{children}</body>
     </html>
   );
 }
