@@ -1,8 +1,8 @@
 # DermNexus — Web
 
-Kozmetik kimyasında yapay zekâ: ürünler arası kimyasal çakışmaları ve cilt uyumunu RAG mimarisiyle denetleyen landing page.
+DermNexus tanıtım sayfası: farklı markaların cilt bakım ürünlerinin birlikte kullanılıp kullanılamayacağını kontrol eden araç.
 
-**Stack:** Next.js 16 · TypeScript · Tailwind CSS v4 · Framer Motion · Supabase
+**Stack:** Next.js 16 · TypeScript · Tailwind CSS v4 · Supabase
 
 ## Kurulum
 
